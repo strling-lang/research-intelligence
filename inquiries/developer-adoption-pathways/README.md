@@ -25,7 +25,7 @@ The answer may inform user-job hypotheses, adoption-friction research, interoper
 
 The [Lab study moderator packet](../regex-cognitive-ergonomics/reports/lab-study-moderator-packet.md) prepares paired tasks using the qualified isolated Lab build and synthetic examples. Estimates of repeated use or switching still require human observations.
 
-Fourth Edition 4.0.3 is released. Website `3187d307` lists STRling Docs and RegEx Docs as available and both Lab surfaces as coming soon. The August website snapshot describes its own period. Current availability establishes opportunities to use the tools. STRling-specific adoption, return, and switching pathways remain hypotheses. [Release](https://github.com/strling-lang/strling/releases/tag/v4.0.3), [Website surface definitions](https://github.com/strling-lang/website/blob/3187d307e1d4707d706b1a7508f0cc5c067cadac/src/data/surfaces.ts).
+Fourth Edition 4.0.3 is released. Website `3187d307` lists STRling Docs and RegEx Docs as available and both Lab surfaces as coming soon. The August website snapshot describes its own period. Current availability establishes opportunities to use the tools. STRling-specific adoption, return, and switching pathways remain hypotheses. [Release](https://github.com/strling-lang/strling/releases/tag/v4.0.3), [Website surface definitions](https://github.com/strling-lang/strling-lang.github.io/blob/3187d307e1d4707d706b1a7508f0cc5c067cadac/src/data/surfaces.ts).
 
 ## Scope
 
@@ -89,7 +89,7 @@ The “Stockholm Syndrome” thesis, universal “write-only” framing, replace
 
 ## Sources
 
-- [STRling Website at `7c7042f`, August provenance](https://github.com/strling-lang/website/tree/7c7042f3d4418533f5dc0283537546529633b081)
+- [STRling Website at `7c7042f`, August provenance](https://github.com/strling-lang/strling-lang.github.io/tree/7c7042f3d4418533f5dc0283537546529633b081)
 - [Lab task study and technical dry run](../regex-cognitive-ergonomics/reports/lab-task-success-and-evidence-interpretation.md)
 - [Stack Overflow 2025 Developer Survey](https://survey.stackoverflow.co/2025/)
 - [JetBrains Developer Ecosystem 2025](https://www.jetbrains.com/lp/devecosystem-2025/)

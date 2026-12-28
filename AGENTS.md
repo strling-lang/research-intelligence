@@ -6,7 +6,7 @@ This repository owns research questions, methods, synthesis, uncertainty,
 negative knowledge, recommendations, provenance, supersession, and downstream
 disposition. Research here is not automatically normative product authority.
 `strling` owns language contracts and implementation; `regex-conformance` owns
-controlled observations and evidence; `website` owns public presentation;
+controlled observations and evidence; `strling-lang.github.io` owns public presentation;
 `.github` owns organization defaults.
 
 ## Authority and entrypoints

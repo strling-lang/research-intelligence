@@ -82,7 +82,7 @@ Boolean support tables as canonical truth, engine names as behavioral identity, 
 
 ## Sources
 
-- [STRling Website at `7c7042f`](https://github.com/strling-lang/website/tree/7c7042f3d4418533f5dc0283537546529633b081)
+- [STRling Website at `7c7042f`](https://github.com/strling-lang/strling-lang.github.io/tree/7c7042f3d4418533f5dc0283537546529633b081)
 - [MDN Browser Compatibility Data](https://github.com/mdn/browser-compat-data)
 - [Unicode Technical Standard #18](https://www.unicode.org/reports/tr18/)
 - [PCRE2 documentation](https://www.pcre.org/current/doc/html/)

@@ -34,7 +34,7 @@ Regex Conformance owns the [canonical researched taxonomy and source-claim bindi
 
 ### Website and product surfaces
 
-[`strling-lang/website`](https://github.com/strling-lang/website) owns the public organization, product, documentation, and interactive-tool surface. Research Intelligence may investigate information architecture and experiences such as Regex Reference or Regex Lab. It neither implements those products nor promises that researched concepts currently exist.
+[`strling-lang/strling-lang.github.io`](https://github.com/strling-lang/strling-lang.github.io) owns the public organization, product, documentation, and interactive-tool surface. Research Intelligence may investigate information architecture and experiences such as Regex Reference or Regex Lab. It neither implements those products nor promises that researched concepts currently exist.
 
 ### Experimental prototypes
 

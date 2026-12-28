@@ -4,7 +4,7 @@ import { readFile } from 'node:fs/promises';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
-const site = resolve(process.argv[2] ?? '../website');
+const site = resolve(process.argv[2] ?? '../strling-lang.github.io');
 const fixtureBytes = await readFile(new URL('./fixtures.json', import.meta.url));
 const { forms } = JSON.parse(fixtureBytes);
 const fromSite = (path) => import(pathToFileURL(resolve(site, path)).href);

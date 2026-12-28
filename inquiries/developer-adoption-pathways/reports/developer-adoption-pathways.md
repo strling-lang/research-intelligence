@@ -10,7 +10,7 @@ Current status: Active input
 
 ## Source verification gaps
 
-Current public-product state was checked at website commit [`7c7042f`](https://github.com/strling-lang/website/tree/7c7042f3d4418533f5dc0283537546529633b081), which presents the Fourth Edition as pre-release and contains no dedicated Reference/Lab funnel or analytics-backed adoption evidence. Selected published sources were checked through [Stack Overflow's 2025 Developer Survey](https://survey.stackoverflow.co/2025/), [JetBrains Developer Ecosystem research](https://www.jetbrains.com/lp/devecosystem-2025/), and the [IEEE Software study of regex usage](https://doi.org/10.1109/MS.2018.2801027).
+Current public-product state was checked at website commit [`7c7042f`](https://github.com/strling-lang/strling-lang.github.io/tree/7c7042f3d4418533f5dc0283537546529633b081), which presents the Fourth Edition as pre-release and contains no dedicated Reference/Lab funnel or analytics-backed adoption evidence. Selected published sources were checked through [Stack Overflow's 2025 Developer Survey](https://survey.stackoverflow.co/2025/), [JetBrains Developer Ecosystem research](https://www.jetbrains.com/lp/devecosystem-2025/), and the [IEEE Software study of regex usage](https://doi.org/10.1109/MS.2018.2801027).
 
 The original research-session marker map is unavailable. Unreconstructed markers link here. Claims about developer populations, migration cost, static-analysis adoption, regex-tool workflows, and LLM performance require claim-level verification against the original studies. Every STRling-specific pathway, funnel, retention prediction, and conversion threshold remains a hypothesis until measured in STRling's population.
 
